@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Para o amor da minha vida 💘</title>
+  <style>
+    body {
+      background: pink;
+      font-family: 'Comic Sans MS', cursive;
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff3366;
+    }
+    p {
+      font-size: 1.5em;
+    }
+    .heart {
+      font-size: 4em;
+      animation: pulse 1s infinite alternate;
+    }
+    @keyframes pulse {
+      from { transform: scale(1); }
+      to { transform: scale(1.2); }
+    }
+    .btn {
+      margin-top: 30px;
+      padding: 15px 25px;
+      font-size: 1.2em;
+      background: #ff3366;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #cc0044;
+    }
+  </style>
+</head>
+<body>
+  <div class="heart">💗</div>
+  <h1>Oi, meu amor!</h1>
+  <p>Esse site é só pra te lembrar<br>o quanto eu te amo 🥹💞</p>
+  <p>Você é a melhor parte do meu dia!</p>
+
+  <button class="btn" onclick="mostrarMensagem()">Clique aqui</button>
+
+  <p id="mensagem"></p>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").innerHTML = "Você é meu lugar favorito no mundo inteiro 💌";
+    }
+  </script>
+</body>
+</html>
